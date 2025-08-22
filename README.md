@@ -1,3 +1,5 @@
+[jaijeetreport.pdf](https://github.com/user-attachments/files/21935827/jaijeetreport.pdf)
+[ForecastingHourlyTraffic.docx](https://github.com/user-attachments/files/21935824/ForecastingHourlyTraffic.docx)
 🚦 Traffic Volume Prediction & Business Impact Analysis for Uber 🚗
 
 📍 Project: Predictive Modeling for Traffic Volumes at Road Junctions
